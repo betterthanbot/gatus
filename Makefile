@@ -1,5 +1,5 @@
 BINARY=gatus
-GATUS_VERSION :=1.0.5
+GATUS_VERSION :=1.0.6
 
 podman-build:
 	podman build \

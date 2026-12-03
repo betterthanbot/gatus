@@ -1,5 +1,5 @@
 # Build the go application into a binary
-FROM golang:1.26.10-alpine AS builder
+FROM golang:1.26.11-alpine AS builder
 RUN apk add --no-cache ca-certificates busybox-static
 WORKDIR /app
 COPY . ./
